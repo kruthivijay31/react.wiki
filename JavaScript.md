@@ -41,8 +41,7 @@
 ```
 
 ## Variables
-- let
-Block level variables
+- **let** - Block level variables
 ```
 // myLetVariable is *not* visible out here
 
@@ -52,7 +51,7 @@ for (let myLetVariable = 0; myLetVariable < 5; myLetVariable++) {
 
 // myLetVariable is *not* visible out here
 ```
-- var - most commonly used, available within the function
+- **var** - most commonly used, available within the function
 ```
 // myVarVariable *is* visible out here
 
@@ -63,7 +62,7 @@ for (var myVarVariable = 0; myVarVariable < 5; myVarVariable++) {
 // myVarVariable *is* visible out here
 ```
 
-- const - constant values can't change, block level
+- **const** - constant values can't change, block level
 ### Boolean operations
 - AND - &&
 - OR - ||
