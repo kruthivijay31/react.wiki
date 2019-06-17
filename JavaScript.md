@@ -39,6 +39,7 @@
 '3' + 4 + 5;  // "345"
  3 + 4 + '5'; // "75"
 ```
+## Objects
 
 ## Variables
 - **let** - Block level variables
@@ -61,12 +62,29 @@ for (var myVarVariable = 0; myVarVariable < 5; myVarVariable++) {
 
 // myVarVariable *is* visible out here
 ```
-
 - **const** - constant values can't change, block level
-### Boolean operations
-- AND - &&
-- OR - ||
-- NOT - !
+
+## Control structure
+- if
+- if else
+- if else if
+- while
+- do while
+- for
+```
+for (var i = 0; i < 5; i++) {
+  // Will execute 5 times
+}
+
+for (let value of array) {
+  // do something with value
+}
+
+for (let property in object) {
+  // do something with object property
+}
+```
+- switch
 
 ## Operators
 - == - No type check (coercion)
@@ -79,6 +97,15 @@ for (var myVarVariable = 0; myVarVariable < 5; myVarVariable++) {
 123 === '123'; // false
 1 === true;    // false
 ```
+- ternary operator
+```
+var allowed = (age > 18) ? 'yes' : 'no';
+```
+### Boolean operations
+- AND - &&
+- OR - ||
+- NOT - !
+
 ### [Arithmetic Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators#Arithmetic_operators)
 - Addition - +
 - Subtraction - -
