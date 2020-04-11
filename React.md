@@ -14,7 +14,15 @@
 * The component takes in params called props(properties)
 # JSX
 * Special syntax, an extension of JS
-* Easy to write. 
+* Easy to write
+## Separation of Concerns
+* Design principle to separate computer programs into distinct sections where each section addresses a separate concern 
+* Reduce coupling and increase cohesion
+* **Coupling** - dependency between modules makes it hard to maintain, scale or enhance code.
+* **Cohesion** - Modules belong together each module taking care of separate concerns. Simplified and easy to maintain. Reuse and independent development.
+* Represents **S** of SOLID principle - single responsibility
+* Module that embodies SoC is called a **module**. Modular.
+* Modularity is achieved through encapsulation. Information is hidden inside code with a well-defined interface. 
 
 ## [Return multiple elements](https://flaviocopes.com/jsx-return-multiple-elements/)
 * Wrap it using div or
