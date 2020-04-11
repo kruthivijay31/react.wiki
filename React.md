@@ -1,7 +1,10 @@
 # React
 * Declarative, efficient and flexible JS library to build UI. 
 * Render a UI and responds to events. 
-* V in MVC but can also be considered as a controller. 
+* V in MVC.
+* Generally in JS apps, we need to see what data changed and imperatively update the entire DOM. But with react, when a component is first initialized, render method is called which returns a light representation of UI to be displayed. When data is changed, the same method is called and react diffs the return value from the previous call and new one and generates a minimal set of changes to be applied to DOM.
+## [Component VS Template](https://reactjs.org/blog/2013/06/05/why-react.html)
+* Controller logic and template are tied together using **View Model**. Tightly coupled template to display logic.
 # React Component
 * A small isolated piece of code
 * Class or function
