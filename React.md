@@ -2,6 +2,7 @@
 * Declarative, efficient and flexible JS library to build UI. 
 * Render a UI and responds to events. 
 * V in MVC.
+* Generate DOM using function calls.
 * Generally in JS apps, we need to see what data changed and imperatively update the entire DOM. But with react, when a component is first initialized, render method is called which returns a light representation of UI to be displayed. When data is changed, the same method is called and react diffs the return value from the previous call and new one and generates a minimal set of changes to be applied to DOM. This process is called as **reconciliation**.
 * The data returned from render is neither a string nor a DOM node — it’s a lightweight description of what the DOM should look like.
 * Generating DOM using JS concerns XSS (cross-site scripting) e.g. string concatenation. React DOM lightweight library creates a description of DOM easily, makes safe to generate a description for the DOM.
@@ -29,8 +30,10 @@ If you want to make a change to the template then we need to track down all the 
 # Props
 * The component takes in params called props(properties)
 # JSX
-* Special syntax, an extension of JS
-* Easy to write
+* Special syntax, an extension of JS. 
+* Optional preprocessor with HTML like syntax. 
+* Takes expressions that look like HTML and convert it into function calls.
+* Easy to write, making it easy for designers to contribute.
 ## Separation of Concerns
 * Design principle to separate computer programs into distinct sections where each section addresses a separate concern 
 * Reduce coupling and increase cohesion
