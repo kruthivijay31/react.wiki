@@ -4,10 +4,22 @@
 * V in MVC.
 * Generally in JS apps, we need to see what data changed and imperatively update the entire DOM. But with react, when a component is first initialized, render method is called which returns a light representation of UI to be displayed. When data is changed, the same method is called and react diffs the return value from the previous call and new one and generates a minimal set of changes to be applied to DOM. This process is called as **reconciliation**.
 * The data returned from render is neither a string nor a DOM node — it’s a lightweight description of what the DOM should look like.
+* Generating DOM using JS concerns XSS (cross-site scripting) e.g. string concatenation. React DOM lightweight library creates a description of DOM easily, makes safe to generate a description for the DOM.
 ## [Component VS Template](https://reactjs.org/blog/2013/06/05/why-react.html)
-* Controller logic and template are tied together using **View Model** (Tightly coupled template to display logic)
+* Controller logic and template are tied together using **View Model**.
+* Since the display logic is tightly coupled to the template, changes are cascading.
+* Template separate technology, not a concern as JS and markup are doing the same thing, handle the event and render data.
+e.g. handlebar (templating language), uses partials for reusing the code by creating shared templates.
+If you want to make a change to the template then we need to track down all the parents using this template to make sure nothing is broken.
+```html
+<p>{{firstname}} {{lastname}}</p>
+```
 # React Component
-* A small isolated piece of code
+* A small isolated piece of code. Highly cohesive reusable building block for UIs, loosely coupled with other components. Similar to legos.
+* Uses abstraction(methods - _handleSubmit_), composition(using components to create components - _TodoApp is composed of TodoList_), and expressions(use expression inside component e.g. _{'Add #' + (this.state.items.length + 1)}_) of JS.
+* React uses components to separate the concerns. Isolated complexity into separate components. 
+* Unit testable
+* Don't write spaghetti code, keep components small and simple. Put only display logic and handle model validation, fetching and data access code in a separate file. 
 * Class or function
 # React Element
 * Render returns react element
@@ -32,3 +44,6 @@
 * Wrap it using div or
 * Use an array or
 * Use Fragment - same as div but doesn’t appear on dom
+
+Reference:
+(React Rethinking Best Practices)[https://www.youtube.com/watch?v=x7cQ3mrcKaY]
