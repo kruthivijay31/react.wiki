@@ -5,7 +5,9 @@
 * Generate DOM using function calls.
 * Generally in JS apps, we need to see what data changed and imperatively update the entire DOM. But with react, when a component is first initialized, render method is called which returns a light representation of UI to be displayed. When data is changed, the same method is called and react diffs the return value from the previous call and new one and generates a minimal set of changes to be applied to DOM. This process is called as **reconciliation**.
 * The data returned from render is neither a string nor a DOM node — it’s a lightweight description of what the DOM should look like.
-* Generating DOM using JS concerns XSS (cross-site scripting) e.g. string concatenation. React DOM lightweight library creates a description of DOM easily, makes safe to generate a description for the DOM.
+* Generating DOM using JS concerns **XSS (cross-site scripting)** e.g. string concatenation. React DOM lightweight library creates a description of DOM easily, makes safe to generate a description for the DOM.
+* Re-rendering on every change makes things simple guaranteed up-to-date data. No data-binding, no dirty-checking
+* **Data binding** in **AngularJS** is the synchronization between the model and the view. When data in the model changes, the view reflects the change, and when data in the view changes, the model is updated as well. 2-way binding.
 ## [Component VS Template](https://reactjs.org/blog/2013/06/05/why-react.html)
 * Controller logic and template are tied together using **View Model**.
 * Since the display logic is tightly coupled to the template, changes are cascading.
@@ -21,7 +23,12 @@ If you want to make a change to the template then we need to track down all the 
 * React uses components to separate the concerns. Isolated complexity into separate components. 
 * Unit testable
 * Don't write spaghetti code, keep components small and simple. Put only display logic and handle model validation, fetching and data access code in a separate file. 
+* When the data changes react re-renders the entire component.
+* Functions that take parameters(props) and output description of UI. The idempotent function produces the same results every time its called.
 * Class or function
+## (Create Components)[https://reactjs.org/docs/thinking-in-react.html]
+* UI and data models tend to adhere to the same information architecture
+* Separate UI into components, where each component matches one piece of the data model. Single responsibility.
 # React Element
 * Render returns react element
 * Lightweight description of what to render
