@@ -1,4 +1,5 @@
 ## JavaScript
+[JS by crockford](https://www.crockford.com/javascript/)
 [JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 - Multi-paradigm - Object-oriented programming and functional programming
 - Dynamic language - Run time check
