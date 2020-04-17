@@ -1,5 +1,6 @@
 # React
-* Declarative, efficient and flexible JS library to build UI. 
+* Declarative, component-based, efficient and flexible JS library to build UI. 
+* Irrespective of tech stack react works, support server-side rendering, and mobile using react native
 * Render a UI and responds to events. 
 * V in MVC.
 * Generate DOM using function calls.
