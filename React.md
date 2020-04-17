@@ -27,7 +27,7 @@ If you want to make a change to the template then we need to track down all the 
 * When the data changes react re-renders the entire component.
 * Functions that take parameters(props) and output description of UI. The idempotent function produces the same results every time its called.
 * Class or function
-## (Create Components)[https://reactjs.org/docs/thinking-in-react.html]
+## [Create Components](https://reactjs.org/docs/thinking-in-react.html)
 * UI and data models tend to adhere to the same information architecture
 * Separate UI into components, where each component matches one piece of the data model. Single responsibility.
 # React Element
