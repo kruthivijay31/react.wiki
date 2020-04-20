@@ -56,6 +56,6 @@ If you want to make a change to the template then we need to track down all the 
 * Use an array or
 * Use Fragment - same as div but doesn’t appear on dom
 
-Reference:
-[React Rethinking Best Practices](https://www.youtube.com/watch?v=x7cQ3mrcKaY)
-[Complete Intro to React v5](https://btholt.github.io/complete-intro-to-react-v5/)
+# Reference:
+- [React Rethinking Best Practices](https://www.youtube.com/watch?v=x7cQ3mrcKaY)
+- [Complete Intro to React v5](https://btholt.github.io/complete-intro-to-react-v5/)
