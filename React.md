@@ -58,4 +58,4 @@ If you want to make a change to the template then we need to track down all the 
 
 # Reference:
 - [React Rethinking Best Practices](https://www.youtube.com/watch?v=x7cQ3mrcKaY)
-- [Complete Intro to React v5](https://btholt.github.io/complete-intro-to-react-v5/)
+- [Complete Intro to React v5](https://btholt.github.io/complete-intro-to-react-v5/), [github](https://github.com/btholt/complete-intro-to-react-v5)
